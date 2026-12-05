@@ -30,6 +30,10 @@ El diseño replica visualmente una referencia de producto SaaS (paleta verde `#4
 |---|---|
 | ![Soluciones y ventajas](docs/screenshots/soluciones.png) | ![Planes y precios](docs/screenshots/precios.png) |
 
+### Demo en vídeo
+
+[Texto para publicar en X](X/contenido-x.md) · [Vídeo MP4](X/landing-demo.mp4) · [GIF 1:1](X/landing-demo-square.gif) · [Portada](X/landing-portada.png)
+
 ### Funcionalidades
 
 - **3 páginas**: Home, Soluciones y ventajas, Precios.
@@ -71,7 +75,7 @@ El repositorio incluye `.github/workflows/deploy.yml`. Para publicarlo:
 1. Sube el proyecto a un repositorio de GitHub.
 2. En **Settings → Pages**, selecciona **Source: GitHub Actions**.
 3. Cada `push` a `main` despliega automáticamente.
-4. La URL será `https://<usuario>.github.io/<repositorio>/`.
+4. La URL del sitio publicado es **https://jon-torlen.github.io/vigilia-security/**.
 
 ### Créditos
 
@@ -104,6 +108,10 @@ The design visually replicates a SaaS product reference (green palette `#488428`
 | Solutions & advantages | Pricing |
 |---|---|
 | ![Solutions and advantages](docs/screenshots/soluciones.png) | ![Plans and pricing](docs/screenshots/precios.png) |
+
+### Video demo
+
+[X post copy](X/contenido-x.md) · [MP4 video](X/landing-demo.mp4) · [1:1 GIF](X/landing-demo-square.gif) · [Cover](X/landing-portada.png)
 
 ### Features
 
@@ -146,7 +154,7 @@ The repo includes `.github/workflows/deploy.yml`. To publish:
 1. Push the project to a GitHub repository.
 2. In **Settings → Pages**, set **Source: GitHub Actions**.
 3. Every push to `main` deploys automatically.
-4. URL: `https://<username>.github.io/<repository>/`.
+4. Published site: **https://jon-torlen.github.io/vigilia-security/**.
 
 ### Credits
 
