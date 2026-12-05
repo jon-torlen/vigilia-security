@@ -1,0 +1,59 @@
+/* ==========================================================================
+   MODULE: MONITORING (Home)
+   ========================================================================== */
+.monitoring {
+  width: min(calc(100% - var(--container-gutter)), 1250px);
+  margin-inline: auto;
+  padding-block: 160px;
+}
+.monitoring__grid {
+  display: grid;
+  grid-template-columns: 0.64fr 1fr;
+  gap: 3rem;
+  align-items: start;
+}
+.monitoring__media img {
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  aspect-ratio: 835 / 1250;
+  object-fit: cover;
+}
+.monitoring__eyebrow { font-size: var(--fs-sm); font-weight: var(--fw-bold); }
+.monitoring__title {
+  margin-top: 0.6rem;
+  font-size: 2rem;
+  font-weight: var(--fw-bold);
+  line-height: 1.22;
+  color: var(--color-primary);
+}
+.monitoring__intro { margin-top: 2rem; font-size: var(--fs-md); }
+.monitoring__callout {
+  margin-top: 1.5rem;
+  padding: 1.5rem 1.75rem;
+  border-radius: 12px;
+  background: var(--color-mist);
+}
+.monitoring__callout-head {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-weight: var(--fw-bold);
+}
+.monitoring__callout-head svg { width: 26px; height: 26px; color: var(--color-primary); flex: none; }
+.monitoring__callout p { margin-top: 0.5rem; margin-left: 2.2rem; line-height: 1.65; }
+.monitoring__sub { margin-top: 2.25rem; font-weight: var(--fw-bold); }
+.monitoring__sub + p { margin-top: 0.6rem; line-height: 1.7; }
+.monitoring .btn { margin-top: 2.25rem; }
+
+@media (max-width: 900px) {
+  .monitoring { width: min(calc(100% - 2.5rem), 1250px); padding-block: 80px; }
+  .monitoring__grid { grid-template-columns: 1fr; gap: 2.5rem; }
+  .monitoring__media img { max-height: 520px; }
+}
+@media (max-width: 560px) {
+  .monitoring { width: calc(100% - 2rem); }
+  .monitoring__title { font-size: 1.65rem; }
+  .monitoring__callout { padding: 1.25rem; }
+  .monitoring__callout p { margin-left: 0; }
+}

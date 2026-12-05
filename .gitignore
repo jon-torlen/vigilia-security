@@ -1,0 +1,8 @@
+# Artefactos temporales de análisis y auditoría
+_ref/
+notes.pdf
+
+# Sistema
+Thumbs.db
+Desktop.ini
+.DS_Store

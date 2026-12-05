@@ -1,0 +1,85 @@
+/* ==========================================================================
+   MODULE: PRICING
+   ========================================================================== */
+.pricing { padding-block: 80px 0; }
+.pricing + .cta-wrap { margin-top: 190px; }
+.pricing__head { text-align: center; }
+.pricing__title {
+  margin-top: 0.5rem;
+  font-size: 2rem;
+  font-weight: var(--fw-bold);
+  color: var(--color-primary);
+}
+.billing-toggle {
+  margin: 2rem auto 0;
+  display: inline-flex;
+  padding: 5px;
+  gap: 4px;
+  border-radius: var(--radius-pill);
+  background: var(--color-mist);
+}
+.billing-toggle button {
+  min-width: 116px;
+  padding: 0.6rem 1rem;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: var(--color-ink);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-bold);
+  transition: background var(--transition), color var(--transition);
+}
+.billing-toggle button.is-active { background: var(--color-primary); color: var(--color-white); }
+.pricing__grid {
+  margin-top: 48px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  align-items: stretch;
+}
+.plan {
+  display: flex;
+  flex-direction: column;
+  padding: 2rem 1.75rem;
+  border: 1px solid var(--color-border);
+  border-radius: 16px;
+  background: var(--color-white);
+}
+.plan--featured { background: var(--color-mist); border-color: var(--color-border); }
+.plan__kicker { font-size: var(--fs-sm); }
+.plan__name { margin-top: 0.35rem; font-size: 1.25rem; font-weight: var(--fw-bold); }
+.plan__price {
+  margin-top: 1.75rem;
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+.plan__price strong { font-size: 3rem; font-weight: var(--fw-bold); line-height: 1; letter-spacing: -0.03em; }
+.plan__price span { font-size: var(--fs-sm); }
+.plan--custom .plan__price strong { color: var(--color-primary); font-size: 2.25rem; }
+.plan .btn { width: 100%; margin-top: 1.75rem; }
+.plan__features { margin-top: 1.75rem; }
+.plan__features li {
+  position: relative;
+  padding-left: 1.1rem;
+  margin-bottom: 0.9rem;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+.plan__features li::before { content: "•"; position: absolute; left: 0; }
+.plan.is-switching .plan__price strong { opacity: 0; transform: translateY(8px); }
+.plan__price strong { transition: opacity 0.25s var(--ease), transform 0.25s var(--ease); }
+
+@media (max-width: 900px) {
+  .pricing { padding-block: 56px 0; }
+  .pricing__grid { grid-template-columns: 1fr; gap: 1.5rem; margin-top: 40px; }
+  .plan { padding: 2rem; }
+}
+@media (max-width: 560px) {
+  .pricing__title { font-size: 1.65rem; }
+  .plan { padding: 1.5rem; }
+  .plan__price strong { font-size: 2.5rem; }
+  .billing-toggle { width: 100%; }
+  .billing-toggle button { flex: 1; min-width: 0; }
+}

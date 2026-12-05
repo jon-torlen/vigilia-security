@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Vigilia Security: CCTV, alarmas, control de acceso y monitoreo 24/7 en una sola plataforma cloud.">
+  <title>Vigilia Security | Seguridad Electrónica Inteligente</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/modules/navbar.css">
+  <link rel="stylesheet" href="css/modules/hero.css">
+  <link rel="stylesheet" href="css/modules/features.css">
+  <link rel="stylesheet" href="css/modules/intro.css">
+  <link rel="stylesheet" href="css/modules/monitoring.css">
+  <link rel="stylesheet" href="css/modules/devices.css">
+  <link rel="stylesheet" href="css/modules/advantage.css">
+  <link rel="stylesheet" href="css/modules/testimonials.css">
+  <link rel="stylesheet" href="css/modules/cta.css">
+  <link rel="stylesheet" href="css/modules/footer.css">
+  <link rel="stylesheet" href="css/modules/modal.css">
+</head>
+<body>
+  <!-- MODULE: NAVBAR -->
+  <header class="site-header" data-navbar>
+    <div class="container-wide navbar">
+      <a class="brand" href="index.html" aria-label="Vigilia Security - Inicio">
+        <svg viewBox="0 0 120 62" role="img" aria-hidden="true">
+          <g fill="none" stroke="currentColor" stroke-width="1.4">
+            <ellipse cx="42" cy="20" rx="21" ry="9"/>
+            <ellipse cx="42" cy="20" rx="9" ry="21"/>
+            <path d="M21 20h42M42 -1v42M25 7c9 8 25 8 34 0M25 33c9-8 25-8 34 0"/>
+            <path d="M12 46 42 12 72 46M57 34 92 50"/>
+          </g>
+        </svg>
+        <span class="brand__text">Vigilia Security</span>
+      </a>
+      <nav class="nav-menu" id="nav-menu" aria-label="Navegación principal">
+        <a class="nav-link is-active" href="index.html">Inicio</a>
+        <a class="nav-link" href="solution.html">Soluciones y ventajas</a>
+        <a class="nav-link" href="pricing.html">Precios</a>
+      </nav>
+      <div class="nav-tools">
+        <button class="lang-button" type="button" aria-label="Idioma: español">
+          <span class="lang-code">ES</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/>
+          </svg>
+          <span aria-hidden="true">⌄</span>
+        </button>
+        <button class="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-menu"><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- MODULE: HERO -->
+    <section class="hero" id="inicio">
+      <div class="container-wide">
+        <div class="hero__card" data-reveal>
+          <h1 class="hero__title">Monitorea tu propiedad,<br>forma a tu equipo,<br>y gestiona pantallas</h1>
+          <p class="hero__text"><strong>Vigilia Security</strong> — todo desde una única plataforma cloud fácil de usar. Con IA de vanguardia y planes flexibles, nos adaptamos a las necesidades de tu negocio.</p>
+          <p class="hero__text hero__text--secondary">Mejora tu seguridad hoy. Prueba Vigilia Security y descubre la diferencia.</p>
+          <button class="btn" type="button" data-quote-open data-service="Monitoreo CCTV">Prueba gratis</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODULE: FEATURES -->
+    <section class="features" aria-label="Características principales">
+      <div class="features__grid">
+        <article class="feature" data-reveal>
+          <div class="feature__icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <path d="M18 8v6M30 8v6M12 14h24v20H12zM24 20a5 5 0 1 0 0 10 5 5 0 0 0 0-10zM24 34v6"/>
+            </svg>
+          </div>
+          <h2 class="feature__title">Nueva función IA</h2>
+          <p class="feature__text">Contrata funciones específicas de visión artificial como suscripción</p>
+        </article>
+        <article class="feature" data-reveal>
+          <div class="feature__icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <path d="M24 4 40 10v12c0 10-7 17-16 22C15 39 8 32 8 22V10z"/>
+              <circle cx="24" cy="22" r="6"/>
+            </svg>
+          </div>
+          <h2 class="feature__title">Monitoreo y control</h2>
+          <p class="feature__text">Vigila tu propiedad y a tu equipo mediante cámaras IP</p>
+        </article>
+        <article class="feature" data-reveal>
+          <div class="feature__icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <path d="m24 5 17 9v20l-17 9-17-9V14z"/><circle cx="24" cy="24" r="6"/>
+            </svg>
+          </div>
+          <h2 class="feature__title">Adaptable a tus necesidades</h2>
+          <p class="feature__text">Funciones personalizadas según lo que tu empresa necesite</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- MODULE: INTRO + VIDEO -->
+    <section class="intro">
+      <div class="container">
+        <span class="eyebrow">Introducción a nuestra solución</span>
+        <h2 class="intro__title">Potencia a tu equipo central, explora posibilidades ilimitadas</h2>
+        <p class="intro__badge">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="currentColor"/><path d="m7.5 12.5 3 3 6-6" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Añadimos constantemente nuevas funciones de IA para mantenerte a la vanguardia.
+        </p>
+        <p class="intro__lead">Monitorea tu propiedad, forma a tu equipo y gestiona pantallas desde una única plataforma cloud. Con IA de vanguardia y planes flexibles, Vigilia Security se adapta a tu negocio.</p>
+      </div>
+      <div class="video-block" data-reveal>
+        <div class="video-frame">
+          <img src="assets/images/video-monitoring.jpg" alt="Técnico configurando una cámara de seguridad en una sala de monitoreo" width="1650" height="855">
+          <button class="video-play" type="button" data-video-open aria-label="Reproducir demo en vídeo"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODULE: MONITORING -->
+    <section class="monitoring" id="soluciones">
+      <div class="monitoring__grid">
+        <div class="monitoring__media" data-reveal>
+          <img src="assets/images/camera-installed.jpg" alt="Cámara de videovigilancia instalada en una pared" width="835" height="1250">
+        </div>
+        <div data-reveal>
+          <span class="monitoring__eyebrow">Descubre Vigilia Security</span>
+          <h2 class="monitoring__title">Monitoreo inteligente de tu espacio de trabajo, hecho fácil</h2>
+          <p class="monitoring__intro">Vigilia Security es tu solución cloud todo en uno para:</p>
+          <div class="monitoring__callout">
+            <div class="monitoring__callout-head">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="currentColor"/><path d="m7.5 12.5 3 3 6-6" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Funciones de IA para mantenerte a la vanguardia.
+            </div>
+            <p>Mantente por delante con nuestras funciones de visión artificial en continua evolución.</p>
+          </div>
+          <p class="monitoring__sub">Revoluciona el monitoreo y la formación</p>
+          <p>Vigila tu propiedad y a tu equipo con cámaras IP avanzadas y forma a los empleados sin problemas con tecnología de realidad aumentada.</p>
+          <p class="monitoring__sub">Adáptate a tus necesidades</p>
+          <p>Elige un plan que se ajuste a lo que necesitas o consúltanos sobre opciones personalizadas.</p>
+          <p>Simplifica la gestión de tu seguridad con Vigilia Security hoy mismo.</p>
+          <a class="btn" href="solution.html">Más funciones</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODULE: DEVICES -->
+    <section class="devices" id="dispositivos">
+      <div class="devices-panel">
+        <div class="devices__grid">
+          <div data-reveal>
+            <span class="devices__eyebrow">Descubre Vigilia Security</span>
+            <h2 class="devices__title">Gestiona múltiples pantallas entre varios dispositivos</h2>
+            <div class="devices__plan">
+              <div class="devices__plan-kicker">¡Fácil de obtener!</div>
+              <div class="devices__price"><strong>Gratis</strong><span>hasta 7 miembros</span></div>
+              <ul>
+                <li>Este plan gratuito es para tu equipo de hasta 7 miembros, para que explores las funciones de Vigilia Security.</li>
+                <li>Sesiones ilimitadas.</li>
+              </ul>
+            </div>
+            <button class="btn" type="button" data-quote-open data-service="Plan gratuito">Más detalles sobre este plan</button>
+          </div>
+          <div class="devices__media" data-reveal>
+            <img src="assets/images/dashboard-devices.png" alt="Panel de videovigilancia abierto en laptop y tablet" width="1160" height="920">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODULE: ADVANTAGE -->
+    <section class="advantage" id="ventajas">
+      <div class="container" data-reveal>
+        <span class="advantage__eyebrow">Nuestra ventaja</span>
+        <h2 class="advantage__title">Visibilidad y control de todo tu equipo en remoto</h2>
+      </div>
+      <div class="advantage__tabs" role="tablist" aria-label="Entorno">
+        <button class="advantage__tab is-active" type="button" role="tab" aria-selected="true" data-advantage-tab="office">Oficina</button>
+        <button class="advantage__tab" type="button" role="tab" aria-selected="false" data-advantage-tab="factory">Fábrica</button>
+      </div>
+      <div class="advantage__steps" data-advantage-panel="office">
+        <div class="step" data-reveal>
+          <div class="step__icon"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="6" y="14" width="26" height="20" rx="4"/><circle cx="19" cy="24" r="5"/><path d="M36 19h6v18H8"/></svg></div>
+          <div class="step__box">Captación por CCTV</div>
+        </div>
+        <div class="step" data-reveal>
+          <div class="step__icon"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="8" y="10" width="32" height="24" rx="3"/><path d="M16 42h16M24 34v8M15 25l5-5 4 4 8-9"/></svg></div>
+          <div class="step__box">Detección de incidencias por monitoreo</div>
+        </div>
+        <div class="step" data-reveal>
+          <div class="step__icon"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M8 16a20 20 0 0 1 32 0v10a8 8 0 0 1-8 8h-4v-8h8M40 16v12"/><rect x="4" y="34" width="12" height="6" rx="3"/></svg></div>
+          <div class="step__box">Videoconferencia con oficina</div>
+        </div>
+        <div class="step" data-reveal>
+          <div class="step__icon"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="24" cy="16" r="8"/><path d="M8 42c0-9 7-14 16-14s16 5 16 14"/><path d="m36 8 2 2 4-4"/></svg></div>
+          <div class="step__box">Formación del equipo</div>
+        </div>
+      </div>
+      <div class="advantage__steps" data-advantage-panel="factory" hidden>
+        <div class="step">
+          <div class="step__icon"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 40V22l12 8V22l12 8V12l16 8v20z"/><path d="M10 40v-6M22 40v-6M34 40v-6"/></svg></div>
+          <div class="step__box">Vigilancia de planta</div>
+        </div>
+        <div class="step">
+          <div class="step__icon"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="24" cy="24" r="14"/><path d="M24 14v11l8 5"/></svg></div>
+          <div class="step__box">Respuesta inmediata</div>
+        </div>
+        <div class="step">
+          <div class="step__icon"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 38 18 26l8 8 16-20"/><path d="M32 14h10v10"/></svg></div>
+          <div class="step__box">Analítica en tiempo real</div>
+        </div>
+        <div class="step">
+          <div class="step__icon"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M24 4 40 10v12c0 10-7 17-16 22C15 39 8 32 8 22V10z"/><path d="m17 24 5 5 9-10"/></svg></div>
+          <div class="step__box">Protección perimetral</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODULE: TESTIMONIALS -->
+    <section class="testimonials-panel" id="testimonios">
+      <span class="testimonials__eyebrow">Testimonios</span>
+      <h2 class="testimonials__title">La voz del cliente</h2>
+      <div class="testimonials__body">
+        <article class="testimonial is-active">
+          <p class="testimonial__quote">Desde que implantamos Vigilia Security, tenemos una visión clara de lo que ocurre en cada una de nuestras instalaciones. Las alertas inteligentes nos avisan antes de que haya un problema y el equipo responde mucho más rápido.</p>
+          <div class="testimonial__meta">
+            <img class="testimonial__avatar" src="assets/images/avatar-client-1.jpg" alt="Foto de Carlos Ruiz" width="150" height="150">
+            <div>
+              <div class="testimonial__stars" aria-label="5 estrellas">★★★★★</div>
+              <div class="testimonial__name">Carlos Ruiz</div>
+              <div class="testimonial__role">Responsable de seguridad</div>
+            </div>
+          </div>
+        </article>
+        <article class="testimonial">
+          <p class="testimonial__quote">La plataforma reúne cámaras, alarmas y control de acceso en un solo lugar. La configuración fue sencilla y el soporte respondió en todo momento. Hoy gestionamos todas las sedes desde una única pantalla.</p>
+          <div class="testimonial__meta">
+            <img class="testimonial__avatar" src="assets/images/avatar-client-2.jpg" alt="Foto de Lucía Martín" width="150" height="150">
+            <div>
+              <div class="testimonial__stars" aria-label="5 estrellas">★★★★★</div>
+              <div class="testimonial__name">Lucía Martín</div>
+              <div class="testimonial__role">Directora de operaciones</div>
+            </div>
+          </div>
+        </article>
+        <div class="testimonials__nav">
+          <button class="slider-btn" type="button" data-testimonial-prev aria-label="Testimonio anterior">‹</button>
+          <button class="slider-btn" type="button" data-testimonial-next aria-label="Testimonio siguiente">›</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODULE: CTA -->
+    <div class="cta-wrap">
+      <section class="cta-banner">
+        <div class="cta-banner__media"><img src="assets/images/cta-camera.jpg" alt="Cámara de seguridad" width="880" height="520"></div>
+        <div class="cta-banner__content">
+          <p class="cta-banner__text">Simplifica la gestión de tu seguridad con Vigilia Security hoy mismo.</p>
+          <button class="btn" type="button" data-quote-open data-service="Contacto comercial">Contacta con ventas</button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- MODULE: FOOTER -->
+  <footer class="site-footer">
+    <div class="container-wide">
+      <div class="footer__top">
+        <div class="footer__logo">
+          <svg viewBox="0 0 120 62" aria-hidden="true">
+            <g fill="none" stroke="currentColor" stroke-width="1.4">
+              <ellipse cx="42" cy="20" rx="21" ry="9"/><ellipse cx="42" cy="20" rx="9" ry="21"/>
+              <path d="M21 20h42M42 -1v42M25 7c9 8 25 8 34 0M25 33c9-8 25-8 34 0"/>
+              <path d="M12 46 42 12 72 46M57 34 92 50"/>
+            </g>
+          </svg>
+          <div class="footer__logo-text">Vigilia Security</div>
+        </div>
+        <div>
+          <div class="footer__heading">Síguenos</div>
+          <div class="footer__social">
+            <a href="https://www.facebook.com" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3l1-4h-4V3.5A1.5 1.5 0 0 1 15.5 2H18V-2h-3a5 5 0 0 0-5 5v2H7v4h3v12h4z" transform="translate(0 2)"/></svg></a>
+            <a href="https://www.instagram.com" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r="1" fill="currentColor" stroke="none"/></svg></a>
+            <a href="https://www.linkedin.com" aria-label="LinkedIn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 9H3v12h3zM4.5 3A1.5 1.5 0 1 0 4.5 6 1.5 1.5 0 0 0 4.5 3M21 13c0-4-2-6-5-6a4 4 0 0 0-4 2v-2H9v12h3v-7c0-1.5 1-2.5 2.5-2.5S17 8.5 17 10v8h4z"/></svg></a>
+            <a href="https://www.youtube.com" aria-label="YouTube" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 6 3-6 3z" fill="currentColor" stroke="none"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <div class="footer__heading">Encuéntranos</div>
+          <p class="footer__address">Vigilia Security S.L.<br>Calle Seguridad 24, 28001 Madrid<br>contacto@vigiliasecurity.com</p>
+        </div>
+        <div>
+          <div class="footer__heading">Google Maps</div>
+          <p class="footer__address">Calle Seguridad 24, 28001 Madrid</p>
+          <div class="footer__map"><img src="assets/images/office-map.png" alt="Mapa de la ubicación de la oficina" width="615" height="385"></div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <div class="footer__col">
+          <div class="footer__col-title">Inicio</div>
+          <a href="index.html#inicio">Nuestro producto</a>
+          <a href="solution.html">Soluciones y ventajas</a>
+          <a href="pricing.html">Precios</a>
+        </div>
+        <div class="footer__col">
+          <div class="footer__col-title">Soluciones y ventajas</div>
+          <a href="solution.html#caracteristicas">Nueva función IA</a>
+          <a href="solution.html#apps">Producto a medida</a>
+          <a href="index.html#ventajas">Monitoreo y formación</a>
+        </div>
+        <div class="footer__col">
+          <div class="footer__col-title">Precios</div>
+          <a href="pricing.html">Gratis</a>
+          <a href="pricing.html">Plan Estándar</a>
+          <a href="pricing.html">Plan Empresa</a>
+        </div>
+      </div>
+      <div class="footer__credit">
+        <a href="https://jon-torlen.github.io/" target="_blank" rel="noopener noreferrer">
+          <img src="assets/images/jt-logo.jpg" alt="Logo de Jonathan Toro" width="256" height="256">
+          <span>Creado por <strong>Jonathan Toro</strong></span>
+        </a>
+      </div>
+      <p class="footer__copyright">Copyright © 2026 Vigilia Security. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- MODULE: MODALES -->
+  <div class="modal" id="quote-modal" role="dialog" aria-modal="true" aria-labelledby="quote-title" hidden>
+    <button class="modal__backdrop" type="button" data-modal-close aria-label="Cerrar"></button>
+    <div class="modal__dialog">
+      <button class="modal__close" type="button" data-modal-close aria-label="Cerrar">×</button>
+      <h2 class="modal__title" id="quote-title">Solicita tu presupuesto</h2>
+      <p class="modal__subtitle">Cuéntanos qué necesitas y te contactaremos sin compromiso.</p>
+      <div class="service-picker" role="group" aria-label="Tipo de servicio">
+        <button class="service-option is-active" type="button" data-service-option="Monitoreo CCTV"><img src="assets/images/video-monitoring.jpg" alt="" width="1650" height="855">CCTV</button>
+        <button class="service-option" type="button" data-service-option="Alarmas"><img src="assets/images/service-alarms.jpg" alt="" width="1280" height="960">Alarmas</button>
+        <button class="service-option" type="button" data-service-option="Control de acceso"><img src="assets/images/service-access-control.png" alt="" width="1280" height="1280">Accesos</button>
+        <button class="service-option" type="button" data-service-option="Centro de monitoreo"><img src="assets/images/service-monitoring.jpg" alt="" width="1650" height="855">Monitoreo</button>
+      </div>
+      <form class="quote-form" id="quote-form" novalidate>
+        <div class="form-row">
+          <div class="form-field"><label for="quote-name">Nombre</label><input id="quote-name" name="name" required autocomplete="name"></div>
+          <div class="form-field"><label for="quote-email">Email</label><input id="quote-email" name="email" type="email" required autocomplete="email"></div>
+        </div>
+        <div class="form-row">
+          <div class="form-field"><label for="quote-phone">Teléfono</label><input id="quote-phone" name="phone" type="tel" autocomplete="tel"></div>
+          <div class="form-field"><label for="quote-service">Servicio</label>
+            <select id="quote-service" name="service">
+              <option>Monitoreo CCTV</option><option>Alarmas</option><option>Control de acceso</option><option>Centro de monitoreo</option><option>Plan gratuito</option><option>Contacto comercial</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-field"><label for="quote-message">Mensaje</label><textarea id="quote-message" name="message" placeholder="Cuéntanos sobre tu proyecto..."></textarea></div>
+        <button class="btn" type="submit">Enviar solicitud</button>
+        <div class="form-success" id="quote-success">¡Gracias! Hemos recibido tu solicitud. Te contactaremos pronto.</div>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal modal--video" id="video-modal" role="dialog" aria-modal="true" aria-labelledby="video-title" hidden>
+    <button class="modal__backdrop" type="button" data-modal-close aria-label="Cerrar"></button>
+    <div class="modal__dialog">
+      <button class="modal__close" type="button" data-modal-close aria-label="Cerrar">×</button>
+      <div class="video-modal__frame"><img src="assets/images/video-monitoring.jpg" alt="Demo de Vigilia Security" width="1650" height="855"></div>
+      <p class="video-modal__caption" id="video-title">Demo de monitoring inteligente — próximamente.</p>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

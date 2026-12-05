@@ -1,0 +1,79 @@
+/* ==========================================================================
+   MODULE: INTRO + VIDEO (Home)
+   ========================================================================== */
+.intro { padding-block: 120px 0; text-align: center; }
+.intro__eyebrow { font-size: var(--fs-sm); font-weight: var(--fw-bold); }
+.intro__title {
+  max-width: 720px;
+  margin: 0.75rem auto 0;
+  font-size: 2rem;
+  font-weight: var(--fw-bold);
+  line-height: 1.22;
+  color: var(--color-primary);
+}
+.intro__badge {
+  margin-top: 1.5rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 1.05rem;
+  font-weight: var(--fw-bold);
+}
+.intro__badge svg { width: 24px; height: 24px; color: var(--color-primary); }
+.intro__lead {
+  max-width: 82ch;
+  margin: 1rem auto 0;
+  font-size: var(--fs-md);
+  line-height: 1.75;
+}
+
+.video-block {
+  width: min(920px, calc(100% - 4rem));
+  margin: 56px auto 0;
+}
+.video-frame {
+  position: relative;
+  aspect-ratio: 1650 / 855;
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--color-ink);
+  box-shadow: 0 20px 55px rgba(0, 0, 0, 0.18);
+}
+.video-frame img { width: 100%; height: 100%; object-fit: cover; }
+.video-play {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 76px;
+  height: 76px;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.62);
+  display: grid;
+  place-items: center;
+  transition: transform var(--transition), background var(--transition);
+}
+.video-play::after {
+  content: "";
+  width: 0;
+  height: 0;
+  border-left: 22px solid var(--color-white);
+  border-top: 14px solid transparent;
+  border-bottom: 14px solid transparent;
+  margin-left: 6px;
+}
+.video-play:hover { transform: scale(1.08); background: var(--color-primary); }
+
+@media (max-width: 900px) {
+  .intro { padding-block: 80px 0; }
+  .intro__badge { margin-top: 1.75rem; font-size: 0.95rem; }
+  .video-block { width: calc(100% - 2.5rem); margin-top: 44px; }
+  .video-play { width: 60px; height: 60px; }
+}
+@media (max-width: 560px) {
+  .intro { padding-block: 64px 0; }
+  .intro__title { font-size: 1.65rem; }
+  .intro__badge { flex-direction: column; gap: 0.35rem; }
+  .video-block { width: calc(100% - 2rem); }
+  .video-play { width: 52px; height: 52px; }
+}

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Planes de Vigilia Security: gratuito, estándar y empresa para CCTV, alarmas y control de acceso.">
+  <title>Precios | Vigilia Security</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/modules/navbar.css">
+  <link rel="stylesheet" href="css/modules/pricing.css">
+  <link rel="stylesheet" href="css/modules/cta.css">
+  <link rel="stylesheet" href="css/modules/footer.css">
+  <link rel="stylesheet" href="css/modules/modal.css">
+</head>
+<body>
+  <!-- MODULE: NAVBAR -->
+  <header class="site-header site-header--static" data-navbar>
+    <div class="container-wide navbar">
+      <a class="brand" href="index.html" aria-label="Vigilia Security - Inicio">
+        <svg viewBox="0 0 120 62" role="img" aria-hidden="true">
+          <g fill="none" stroke="currentColor" stroke-width="1.4">
+            <ellipse cx="42" cy="20" rx="21" ry="9"/><ellipse cx="42" cy="20" rx="9" ry="21"/>
+            <path d="M21 20h42M42 -1v42M25 7c9 8 25 8 34 0M25 33c9-8 25-8 34 0"/><path d="M12 46 42 12 72 46M57 34 92 50"/>
+          </g>
+        </svg>
+        <span class="brand__text">Vigilia Security</span>
+      </a>
+      <nav class="nav-menu" id="nav-menu" aria-label="Navegación principal">
+        <a class="nav-link" href="index.html">Inicio</a>
+        <a class="nav-link" href="solution.html">Soluciones y ventajas</a>
+        <a class="nav-link is-active" href="pricing.html">Precios</a>
+      </nav>
+      <div class="nav-tools">
+        <button class="lang-button" type="button" aria-label="Idioma: español"><span class="lang-code">ES</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg><span aria-hidden="true">⌄</span>
+        </button>
+        <button class="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-menu"><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- MODULE: PRICING -->
+    <section class="pricing">
+      <div class="container">
+        <div class="pricing__head" data-reveal>
+          <span class="eyebrow">Precios</span>
+          <h1 class="pricing__title">Elige el plan adecuado para tu empresa</h1>
+          <div class="billing-toggle" role="group" aria-label="Periodo de facturación">
+            <button class="is-active" type="button" data-billing="monthly" aria-pressed="true">Mensual</button>
+            <button type="button" data-billing="yearly" aria-pressed="false">Anual −20%</button>
+          </div>
+        </div>
+        <div class="pricing__grid">
+          <article class="plan" data-reveal>
+            <span class="plan__kicker">Vigilia Básico</span>
+            <h2 class="plan__name">Plan gratuito</h2>
+            <div class="plan__price"><strong data-price-monthly="Gratis" data-price-yearly="Gratis">Gratis</strong><span>hasta 7 miembros</span></div>
+            <button class="btn btn-outline" type="button" data-quote-open data-service="Plan gratuito">Elegir plan</button>
+            <ul class="plan__features">
+              <li>Sesiones ilimitadas.</li>
+              <li>El enlace de sesión no está incluido para miembros externos.</li>
+              <li>Este plan gratuito es para tu equipo de hasta 7 miembros, para que explores las funciones de Vigilia Security.</li>
+              <li>Las sesiones son ilimitadas para los miembros de Vigilia.</li>
+              <li>No podrás invitar a miembros externos a una sesión.</li>
+              <li>Si necesitas que miembros externos se unan a tus sesiones, considera el plan Estándar.</li>
+            </ul>
+          </article>
+          <article class="plan plan--featured" data-reveal>
+            <span class="plan__kicker">Vigilia Profesional</span>
+            <h2 class="plan__name">Plan estándar</h2>
+            <div class="plan__price"><strong data-price-monthly="SGD7.75" data-price-yearly="SGD6.20">SGD7.75</strong><span>/miembro/mes</span></div>
+            <button class="btn" type="button" data-quote-open data-service="Plan estándar">Elegir plan</button>
+            <ul class="plan__features">
+              <li>Sesiones y miembros ilimitados.</li>
+              <li>10 créditos incluidos para crear enlaces de sesión para miembros externos.</li>
+              <li>Cada enlace de sesión requiere 1 crédito.</li>
+              <li>El plan Estándar permite invitar hasta 10 miembros externos a sesiones de Vigilia al mes.</li>
+              <li>Para invitar a miembros externos, debes crear un enlace de sesión usando 1 crédito por enlace.</li>
+              <li>Una vez creado un enlace, un número ilimitado de miembros externos puede unirse a la sesión.</li>
+              <li>Si necesitas más de 10 sesiones al mes con miembros externos, puedes adquirir paquetes de créditos adicionales.</li>
+            </ul>
+          </article>
+          <article class="plan plan--custom" data-reveal>
+            <span class="plan__kicker">Vigilia Corporativo</span>
+            <h2 class="plan__name">Plan empresa</h2>
+            <div class="plan__price"><strong>Precio a medida</strong></div>
+            <button class="btn" type="button" data-quote-open data-service="Plan empresa">Contactar ventas</button>
+            <ul class="plan__features">
+              <li>Contacta con nuestro equipo comercial para un paquete personalizado según tus necesidades.</li>
+              <li>Instalación y configuración asistida.</li>
+              <li>Informes y analítica avanzada.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODULE: CTA -->
+    <div class="cta-wrap">
+      <section class="cta-banner">
+        <div class="cta-banner__media"><img src="assets/images/cta-camera.jpg" alt="Cámara de seguridad" width="880" height="520"></div>
+        <div class="cta-banner__content">
+          <p class="cta-banner__text">Simplifica la gestión de tu seguridad con Vigilia Security hoy mismo.</p>
+          <button class="btn" type="button" data-quote-open data-service="Contacto comercial">Contacta con ventas</button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- MODULE: FOOTER -->
+  <footer class="site-footer">
+    <div class="container-wide">
+      <div class="footer__top">
+        <div class="footer__logo">
+          <svg viewBox="0 0 120 62" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4"><ellipse cx="42" cy="20" rx="21" ry="9"/><ellipse cx="42" cy="20" rx="9" ry="21"/><path d="M21 20h42M42 -1v42M25 7c9 8 25 8 34 0M25 33c9-8 25-8 34 0M12 46 42 12 72 46M57 34 92 50"/></g></svg>
+          <div class="footer__logo-text">Vigilia Security</div>
+        </div>
+        <div><div class="footer__heading">Síguenos</div><div class="footer__social">
+          <a href="https://www.facebook.com" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3l1-4h-4V3.5A1.5 1.5 0 0 1 15.5 2H18V-2h-3a5 5 0 0 0-5 5v2H7v4h3v12h4z" transform="translate(0 2)"/></svg></a>
+          <a href="https://www.instagram.com" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r="1" fill="currentColor" stroke="none"/></svg></a>
+          <a href="https://www.linkedin.com" aria-label="LinkedIn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 9H3v12h3zM4.5 3A1.5 1.5 0 1 0 4.5 6 1.5 1.5 0 0 0 4.5 3M21 13c0-4-2-6-5-6a4 4 0 0 0-4 2v-2H9v12h3v-7c0-1.5 1-2.5 2.5-2.5S17 8.5 17 10v8h4z"/></svg></a>
+          <a href="https://www.youtube.com" aria-label="YouTube" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 6 3-6 3z" fill="currentColor" stroke="none"/></svg></a>
+        </div></div>
+        <div><div class="footer__heading">Encuéntranos</div><p class="footer__address">Vigilia Security S.L.<br>Calle Seguridad 24, 28001 Madrid<br>contacto@vigiliasecurity.com</p></div>
+        <div><div class="footer__heading">Google Maps</div><p class="footer__address">Calle Seguridad 24, 28001 Madrid</p><div class="footer__map"><img src="assets/images/office-map.png" alt="Mapa de la ubicación de la oficina" width="615" height="385"></div></div>
+      </div>
+      <div class="footer__bottom">
+        <div class="footer__col"><div class="footer__col-title">Inicio</div><a href="index.html#inicio">Nuestro producto</a><a href="solution.html">Soluciones y ventajas</a><a href="pricing.html">Precios</a></div>
+        <div class="footer__col"><div class="footer__col-title">Soluciones y ventajas</div><a href="solution.html#caracteristicas">Nueva función IA</a><a href="solution.html#apps">Producto a medida</a><a href="index.html#ventajas">Monitoreo y formación</a></div>
+        <div class="footer__col"><div class="footer__col-title">Precios</div><a href="pricing.html">Gratis</a><a href="pricing.html">Plan Estándar</a><a href="pricing.html">Plan Empresa</a></div>
+      </div>
+      <div class="footer__credit">
+        <a href="https://jon-torlen.github.io/" target="_blank" rel="noopener noreferrer">
+          <img src="assets/images/jt-logo.jpg" alt="Logo de Jonathan Toro" width="256" height="256">
+          <span>Creado por <strong>Jonathan Toro</strong></span>
+        </a>
+      </div>
+      <p class="footer__copyright">Copyright © 2026 Vigilia Security. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- MODULE: MODALES -->
+  <div class="modal" id="quote-modal" role="dialog" aria-modal="true" aria-labelledby="quote-title" hidden>
+    <button class="modal__backdrop" type="button" data-modal-close aria-label="Cerrar"></button>
+    <div class="modal__dialog">
+      <button class="modal__close" type="button" data-modal-close aria-label="Cerrar">×</button>
+      <h2 class="modal__title" id="quote-title">Solicita tu presupuesto</h2>
+      <p class="modal__subtitle">Cuéntanos qué necesitas y te contactaremos sin compromiso.</p>
+      <div class="service-picker" role="group" aria-label="Tipo de servicio">
+        <button class="service-option is-active" type="button" data-service-option="Monitoreo CCTV"><img src="assets/images/video-monitoring.jpg" alt="" width="1650" height="855">CCTV</button>
+        <button class="service-option" type="button" data-service-option="Alarmas"><img src="assets/images/service-alarms.jpg" alt="" width="1280" height="960">Alarmas</button>
+        <button class="service-option" type="button" data-service-option="Control de acceso"><img src="assets/images/service-access-control.png" alt="" width="1280" height="1280">Accesos</button>
+        <button class="service-option" type="button" data-service-option="Centro de monitoreo"><img src="assets/images/service-monitoring.jpg" alt="" width="1650" height="855">Monitoreo</button>
+      </div>
+      <form class="quote-form" id="quote-form" novalidate>
+        <div class="form-row">
+          <div class="form-field"><label for="quote-name">Nombre</label><input id="quote-name" name="name" required autocomplete="name"></div>
+          <div class="form-field"><label for="quote-email">Email</label><input id="quote-email" name="email" type="email" required autocomplete="email"></div>
+        </div>
+        <div class="form-row">
+          <div class="form-field"><label for="quote-phone">Teléfono</label><input id="quote-phone" name="phone" type="tel" autocomplete="tel"></div>
+          <div class="form-field"><label for="quote-service">Servicio</label><select id="quote-service" name="service"><option>Monitoreo CCTV</option><option>Alarmas</option><option>Control de acceso</option><option>Centro de monitoreo</option><option>Plan gratuito</option><option>Plan estándar</option><option>Plan empresa</option><option>Contacto comercial</option></select></div>
+        </div>
+        <div class="form-field"><label for="quote-message">Mensaje</label><textarea id="quote-message" name="message" placeholder="Cuéntanos sobre tu proyecto..."></textarea></div>
+        <button class="btn" type="submit">Enviar solicitud</button>
+        <div class="form-success" id="quote-success">¡Gracias! Hemos recibido tu solicitud. Te contactaremos pronto.</div>
+      </form>
+    </div>
+  </div>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

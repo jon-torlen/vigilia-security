@@ -1,0 +1,62 @@
+/* ==========================================================================
+   DESIGN TOKENS — Seguridad Electrónica
+   Paleta extraída de "Design notes and documentation.jpg" y muestreada
+   directamente de la referencia (1-Home.jpg).
+   ========================================================================== */
+:root {
+  /* ---- Marca / paleta exacta de la referencia ---- */
+  --color-primary:        #488428; /* verde principal (notas de diseño) */
+  --color-primary-dark:   #3A6B20; /* hover / estados */
+  --color-primary-deep:   #122A06; /* tarjeta hero sobre foto (muestreado) */
+  --color-primary-veil:   #1D3118; /* franja "Our Advantage" (muestreado) */
+  --color-sage:           #C8D5C1; /* verde suave / pestañas activas */
+  --color-mist:           #EAEEE8; /* superficies claras (notas: #EAEEE8) */
+  --color-mint:           #5CC89E; /* acento turquesa (iconos) */
+  --color-white:          #FFFFFF;
+  --color-ink:            #262626; /* texto principal */
+  --color-ink-soft:       #4A4A4A; /* texto secundario */
+  --color-muted:          #7A7A7A; /* texto desactivado / testimonio inactivo */
+  --color-border:         #DCE3D8; /* bordes de tarjetas */
+  --color-star:           #FFC107; /* estrellas de testimonios */
+
+  /* ---- Tipografía (Google Fonts: Roboto) ---- */
+  --font-family:          "Roboto", "Helvetica Neue", Arial, sans-serif;
+  --fs-hero:              3rem;     /* 48px — escala Roboto de las notas de diseño */
+  --fs-h2:                2rem;     /* 32px — escala Roboto de las notas */
+  --fs-h3:                1.5rem;   /* 24px */
+  --fs-lg:                1.25rem;  /* 20px */
+  --fs-md:                1rem;     /* 16px */
+  --fs-sm:                0.875rem; /* 14px */
+  --fs-xs:                0.75rem;  /* 12px */
+  --fw-regular:           400;
+  --fw-medium:            500;
+  --fw-bold:              700;
+
+  /* ---- Espaciado (múltiplos de 8) ---- */
+  --space-1:  0.5rem;   /* 8px  */
+  --space-2:  1rem;     /* 16px */
+  --space-3:  1.5rem;   /* 24px */
+  --space-4:  2rem;     /* 32px */
+  --space-5:  2.5rem;   /* 40px */
+  --space-6:  3rem;     /* 48px */
+  --space-8:  4rem;     /* 64px  */
+  --space-10: 5rem;     /* 80px  */
+  --space-12: 6rem;     /* 96px  */
+  --section-pad: clamp(4rem, 8vw, 8rem);
+
+  /* ---- Contenedores y radios ---- */
+  --container:            1250px;
+  --container-wide:       1250px;
+  --container-gutter:     10.5rem;  /* 168px: 1112px útiles a 1280, tope 1250px */
+  --radius-sm:            8px;
+  --radius-md:            16px;
+  --radius-lg:            24px;
+  --radius-pill:          999px;
+
+  /* ---- Sombras y transiciones ---- */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 12px 32px rgba(0, 0, 0, 0.10);
+  --shadow-lg: 0 24px 64px rgba(0, 0, 0, 0.16);
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition: 0.3s var(--ease);
+}

@@ -1,0 +1,105 @@
+/* ==========================================================================
+   MODULE: SOLUTION (Solution & Advantage page)
+   ========================================================================== */
+.solution-flow { padding-block: 96px 40px; text-align: center; }
+.solution-flow__title {
+  margin-top: 0.5rem;
+  font-size: 2rem;
+  font-weight: var(--fw-bold);
+  line-height: 1.25;
+  color: var(--color-primary);
+}
+.solution-flow__lead { max-width: 1000px; margin: 1.75rem auto 0; line-height: 1.7; }
+.flow-row {
+  position: relative;
+  margin-top: 72px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 7rem;
+  align-items: start;
+}
+.flow-row--reverse { margin-top: 120px; }
+.flow-card { position: relative; }
+.flow-card__icon {
+  height: 70px;
+  display: grid;
+  place-items: end center;
+}
+.flow-card__icon svg { width: 56px; height: 56px; color: var(--color-primary); }
+.flow-card__icon svg .mint { color: var(--color-mint); }
+.flow-card__box {
+  width: 100%;
+  max-width: 230px;
+  margin-inline: auto;
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--color-primary);
+  border-radius: 10px;
+  text-align: center;
+}
+.flow-card__title { font-size: 1rem; font-weight: var(--fw-bold); line-height: 1.35; color: var(--color-primary); }
+.flow-card__text { margin-top: 0.5rem; font-size: 0.9375rem; line-height: 1.5; }
+.flow-card:not(:last-child)::after {
+  position: absolute;
+  top: 132px;
+  right: -3.4rem;
+  font-size: 1.6rem;
+  color: var(--color-primary);
+  font-weight: var(--fw-bold);
+}
+.flow-row:not(.flow-row--reverse) .flow-card:not(:last-child)::after { content: "→"; }
+.flow-row--reverse .flow-card:not(:last-child)::after { content: "←"; }
+.flow-row--reverse .flow-card__icon { align-items: start; }
+/* Flecha de cierre del circuito (baja en la fila 1, retrocede en la fila 2) */
+.flow-row::after {
+  position: absolute;
+  top: 128px;
+  right: 0;
+  font-size: 1.6rem;
+  font-weight: var(--fw-bold);
+  color: var(--color-primary);
+}
+.flow-row:not(.flow-row--reverse)::after { content: "↴"; }
+.flow-row--reverse::after { content: "←"; }
+
+.apps { padding-block: 150px 0; text-align: center; }
+.apps__title {
+  margin-top: 0.5rem;
+  font-size: 2rem;
+  font-weight: var(--fw-bold);
+  line-height: 1.25;
+  color: var(--color-primary);
+}
+.apps__grid {
+  margin-top: 72px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3rem;
+}
+.app-card { text-align: left; }
+.app-card__media {
+  height: 420px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  overflow: hidden;
+}
+.app-card__media img { max-height: 100%; width: auto; object-fit: contain; }
+.app-card__rule { height: 2px; margin-top: 2rem; background: var(--color-primary); }
+.app-card__name { margin-top: 1.25rem; font-size: 1.25rem; font-weight: var(--fw-bold); }
+.app-card__list { margin-top: 1.5rem; }
+.app-card__list li { margin-bottom: 1rem; font-size: 1rem; }
+
+@media (max-width: 900px) {
+  .solution-flow, .apps { padding-block: 80px 20px; }
+  .flow-row, .flow-row--reverse, .apps__grid { grid-template-columns: 1fr; gap: 2.5rem; margin-top: 48px; }
+  .flow-card:not(:last-child)::after,
+  .flow-row::after { display: none; }
+  .flow-card__icon { height: auto; justify-items: start; place-items: start; }
+  .flow-card__box { margin-inline: 0; max-width: 100%; }
+  .app-card__media { height: 300px; }
+}
+@media (max-width: 560px) {
+  .solution-flow__title,
+  .apps__title { font-size: 1.65rem; }
+  .app-card__media { height: 260px; }
+}
